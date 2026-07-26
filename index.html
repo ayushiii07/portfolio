@@ -1,0 +1,1302 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ayushi | Premium Frontend Web Developer</title>
+    <meta
+      name="description"
+      content="Ayushi is a Frontend Web Developer crafting modern, responsive, high-converting websites for businesses with clean code and luxury UI design."
+    />
+    <meta
+      name="keywords"
+      content="Frontend Developer, Web Developer, Ayushi, Portfolio, HTML, CSS, JavaScript, Web Design, Responsive Websites"
+    />
+    <meta name="author" content="Ayushi" />
+
+    <!-- Open Graph / Social Media Meta -->
+    <meta
+      property="og:title"
+      content="Ayushi | Frontend Web Developer Portfolio"
+    />
+    <meta
+      property="og:description"
+      content="Crafting modern, responsive and high-converting websites for businesses."
+    />
+    <meta property="og:type" content="website" />
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,400;0,600;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- FontAwesome Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+
+    <!-- Custom Stylesheet -->
+    <link rel="stylesheet" href="css/styles.css" />
+    <script
+      type="text/javascript"
+      src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"
+    ></script>
+    <script type="text/javascript">
+      (function () {
+        emailjs.init({
+          publicKey: "dr3t2OS4QE6icyxpE",
+        });
+      })();
+    </script>
+  </head>
+  <body>
+    <!-- Preloader -->
+    <div class="preloader" id="preloader">
+      <div class="loader-spinner"></div>
+      <div class="loader-text">AYUSHI TIWARI</div>
+    </div>
+
+    <!-- Ambient Particle Canvas & Background Glow Orbs -->
+    <canvas id="bg-canvas"></canvas>
+    <div class="glow-orb glow-orb-1"></div>
+    <div class="glow-orb glow-orb-2"></div>
+
+    <!-- Sticky Navbar -->
+    <header class="navbar" id="navbar">
+      <div class="container nav-container">
+        <a href="#home" class="nav-logo">
+          <span class="logo-badge"></span>
+          <span
+            >Ayushi<span class="text-gradient">&nbsp;&nbsp;Tiwari</span></span
+          >
+        </a>
+
+        <nav class="nav-links" id="navLinks">
+          <a href="#home" class="nav-link active">Home</a>
+          <a href="#about" class="nav-link">About</a>
+          <a href="#skills" class="nav-link">Skills</a>
+          <a href="#services" class="nav-link">Services</a>
+          <a href="#projects" class="nav-link">Projects</a>
+          <a href="#process" class="nav-link">Process</a>
+          <a href="#contact" class="nav-link">Contact</a>
+        </nav>
+
+        <div class="status-indicator">
+          <span class="pulse-dot"></span>
+          <span>Available for Work</span>
+        </div>
+
+        <button
+          class="mobile-menu-btn"
+          id="mobileMenuBtn"
+          aria-label="Toggle navigation menu"
+        >
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <!-- ==================== HERO SECTION ==================== -->
+      <section class="hero" id="home">
+        <div class="container hero-grid">
+          <div class="hero-content reveal-fade-up">
+            <div class="section-badge">
+              <i class="fa-solid fa-sparkles"></i> Frontend Developer
+            </div>
+            <h1 class="hero-title">
+              Hi, I'm <span class="text-gradient">Ayushi</span>
+            </h1>
+            <h2 class="hero-subtitle">
+              <span id="typing-text"></span><span class="typing-cursor"></span>
+            </h2>
+            <p class="hero-desc">
+              Crafting modern, responsive, and high-converting websites for
+              businesses. I help brands build an unforgettable online presence
+              with clean code, intuitive UI, and fast performance.
+            </p>
+
+            <div class="hero-actions">
+              <a href="#projects" class="btn btn-primary">
+                <i class="fa-solid fa-briefcase"></i> View Projects
+              </a>
+              <a href="#contact" class="btn btn-outline">
+                <i class="fa-solid fa-paper-plane"></i> Contact Me
+              </a>
+            </div>
+
+            <div class="social-links">
+              <a
+                href="https://github.com/"
+                target="_blank"
+                rel="noopener"
+                class="btn-icon"
+                aria-label="GitHub Profile"
+              >
+                <i class="fa-brands fa-github"></i>
+              </a>
+              <a
+                href="https://www.linkedin.com/in/ayushi-tiwari-560465274/"
+                target="_blank"
+                rel="noopener"
+                class="btn-icon"
+                aria-label="LinkedIn Profile"
+              >
+                <i class="fa-brands fa-linkedin-in"></i>
+              </a>
+              <!-- <a
+                href="mailto:ayushiidesigns@gmail.com"
+                class="btn-icon"
+                aria-label="Email Me"
+              >
+                <i class="fa-solid fa-envelope"></i>
+              </a>
+              <a
+                href="https://twitter.com"
+                target="_blank"
+                rel="noopener"
+                class="btn-icon"
+                aria-label="Twitter Profile"
+              > -->
+              <!-- <i class="fa-brands fa-x-twitter"></i>
+              </a> -->
+            </div>
+          </div>
+
+          <div class="hero-visual reveal-fade-up">
+            <div class="glass-card code-card-container">
+              <div class="code-header">
+                <div class="window-dots">
+                  <span class="dot dot-red"></span>
+                  <span class="dot dot-yellow"></span>
+                  <span class="dot dot-green"></span>
+                </div>
+                <span class="file-name">developer.js</span>
+              </div>
+              <div class="code-body">
+                <p>
+                  <span class="code-keyword">const</span>
+                  <span class="code-variable">developer</span> = {
+                </p>
+                <p>
+                  &nbsp;&nbsp;name: <span class="code-string">'Ayushi'</span>,
+                </p>
+                <p>
+                  &nbsp;&nbsp;role:
+                  <span class="code-string">'Frontend Web Developer'</span>,
+                </p>
+                <p>
+                  &nbsp;&nbsp;skills: [<span class="code-string">'HTML5'</span>,
+                  <span class="code-string">'CSS3'</span>,
+                  <span class="code-string">'JavaScript'</span>],
+                </p>
+                <p>
+                  &nbsp;&nbsp;focus:
+                  <span class="code-string"
+                    >'Clean Code & Pixel-Perfect UI'</span
+                  >,
+                </p>
+                <p>
+                  &nbsp;&nbsp;hardWorker: <span class="code-keyword">true</span>
+                </p>
+                <p>};</p>
+                <br />
+                <p>
+                  <span class="code-comment"
+                    >// Let's build something extraordinary!</span
+                  >
+                </p>
+                <p>
+                  <span class="code-keyword">developer</span>.createMagic();
+                </p>
+              </div>
+
+              <!-- Floating Badges -->
+              <div class="floating-tech-badge badge-1">
+                <i class="fa-brands fa-js" style="color: #f7df1e"></i> Modern JS
+                ES6+
+              </div>
+              <div class="floating-tech-badge badge-2">
+                <i class="fa-solid fa-bolt" style="color: #06b6d4"></i> Ultra
+                Fast Load
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== ABOUT ME ==================== -->
+      <section class="section-padding" id="about">
+        <div class="container">
+          <div class="section-header reveal-fade-up">
+            <div class="section-badge">About Me</div>
+            <h2 class="section-title">Driven by Design, Focused on Code</h2>
+            <p class="section-subtitle">
+              A glimpse into my journey, passion, and commitment to web
+              excellence.
+            </p>
+          </div>
+
+          <div class="about-grid">
+            <div class="about-image-wrapper glass-card reveal-fade-up">
+              <img
+                src="assets/images/ayushi.png"
+                alt="Ayushi - Frontend Developer"
+                class="about-img"
+                loading="lazy"
+              />
+            </div>
+
+            <div class="about-info reveal-fade-up">
+              <h3>Turning Web Visions into Digital Reality</h3>
+              <p class="about-text">
+                My web development journey began with a curiosity for how
+                visually stunning websites come to life. Today, I specialize in
+                crafting clean, semantic, and high-performance frontend
+                solutions using pure HTML5, CSS3, and JavaScript.
+              </p>
+              <p class="about-text">
+                I believe that a great website isn't just about pretty
+                colors—it's about seamless responsiveness, accessibility, fast
+                loading speeds, and an intuitive user interface that converts
+                visitors into loyal clients.
+              </p>
+
+              <!-- <div class="stats-grid">
+                <div class="glass-card stat-card reveal-fade-up">
+                  <div class="stat-number" data-target="25" data-suffix="+">
+                    0
+                  </div>
+                  <div class="stat-label">Projects Completed</div>
+                </div>
+
+                <div class="glass-card stat-card reveal-fade-up">
+                  <div class="stat-number" data-target="12" data-suffix="+">
+                    0
+                  </div>
+                  <div class="stat-label">Technologies Learned</div>
+                </div>
+
+                <div class="glass-card stat-card reveal-fade-up">
+                  <div class="stat-number" data-target="15" data-suffix="+">
+                    0
+                  </div>
+                  <div class="stat-label">Happy Clients</div>
+                </div>
+
+                <div class="glass-card stat-card reveal-fade-up">
+                  <div class="stat-number" data-target="100" data-suffix="%">
+                    0
+                  </div>
+                  <div class="stat-label">Clean Responsive Code</div>
+                </div>
+              </div> -->
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== SKILLS SECTION ==================== -->
+      <section class="section-padding" id="skills">
+        <div class="container">
+          <div class="section-header reveal-fade-up">
+            <div class="section-badge">My Toolkit</div>
+            <h2 class="section-title">Skills & Technologies</h2>
+            <p class="section-subtitle">
+              Core web engineering stack, modern tools, and continuous learning.
+            </p>
+          </div>
+
+          <!-- Languages -->
+          <div class="skills-category reveal-fade-up">
+            <h3 class="category-title">
+              <i class="fa-solid fa-code text-gradient"></i> Core Languages
+            </h3>
+            <div class="skills-grid">
+              <div class="glass-card skill-card reveal-fade-up">
+                <div class="skill-header">
+                  <div class="skill-icon">
+                    <i class="fa-brands fa-html5" style="color: #e34f26"></i>
+                  </div>
+                  <div class="skill-name">HTML5</div>
+                </div>
+                <div class="skill-progress-bg">
+                  <div class="skill-progress-fill" data-width="95%"></div>
+                </div>
+              </div>
+
+              <div class="glass-card skill-card reveal-fade-up">
+                <div class="skill-header">
+                  <div class="skill-icon">
+                    <i class="fa-brands fa-css3-alt" style="color: #1572b6"></i>
+                  </div>
+                  <div class="skill-name">CSS3 & Flexbox/Grid</div>
+                </div>
+                <div class="skill-progress-bg">
+                  <div class="skill-progress-fill" data-width="92%"></div>
+                </div>
+              </div>
+
+              <div class="glass-card skill-card reveal-fade-up">
+                <div class="skill-header">
+                  <div class="skill-icon">
+                    <i class="fa-brands fa-js" style="color: #f7df1e"></i>
+                  </div>
+                  <div class="skill-name">JavaScript (ES6+)</div>
+                </div>
+                <div class="skill-progress-bg">
+                  <div class="skill-progress-fill" data-width="88%"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Currently Learning -->
+          <div class="skills-category reveal-fade-up">
+            <h3 class="category-title">
+              <i class="fa-solid fa-graduation-cap text-gradient"></i> Currently
+              Learning & Expanding
+            </h3>
+            <div class="skills-grid">
+              <div class="glass-card skill-card reveal-fade-up">
+                <div class="skill-header">
+                  <div class="skill-icon">
+                    <i class="fa-brands fa-react" style="color: #61dafb"></i>
+                  </div>
+                  <div class="skill-name">React.js</div>
+                </div>
+                <div class="skill-progress-bg">
+                  <div class="skill-progress-fill" data-width="70%"></div>
+                </div>
+              </div>
+
+              <div class="glass-card skill-card reveal-fade-up">
+                <div class="skill-header">
+                  <div class="skill-icon">
+                    <i class="fa-brands fa-node-js" style="color: #68a063"></i>
+                  </div>
+                  <div class="skill-name">Node.js</div>
+                </div>
+                <div class="skill-progress-bg">
+                  <div class="skill-progress-fill" data-width="65%"></div>
+                </div>
+              </div>
+
+              <div class="glass-card skill-card reveal-fade-up">
+                <div class="skill-header">
+                  <div class="skill-icon">
+                    <i class="fa-solid fa-server" style="color: #a855f7"></i>
+                  </div>
+                  <div class="skill-name">Express.js</div>
+                </div>
+                <div class="skill-progress-bg">
+                  <div class="skill-progress-fill" data-width="60%"></div>
+                </div>
+              </div>
+
+              <div class="glass-card skill-card reveal-fade-up">
+                <div class="skill-header">
+                  <div class="skill-icon">
+                    <i class="fa-solid fa-database" style="color: #47a248"></i>
+                  </div>
+                  <div class="skill-name">MongoDB</div>
+                </div>
+                <div class="skill-progress-bg">
+                  <div class="skill-progress-fill" data-width="58%"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tools -->
+          <div class="skills-category reveal-fade-up">
+            <h3 class="category-title">
+              <i class="fa-solid fa-screwdriver-wrench text-gradient"></i> Tools
+              & Workflow
+            </h3>
+            <div class="skills-grid">
+              <div class="glass-card skill-card reveal-fade-up">
+                <div class="skill-header">
+                  <div class="skill-icon">
+                    <i class="fa-brands fa-git-alt" style="color: #f05032"></i>
+                  </div>
+                  <div class="skill-name">Git & Version Control</div>
+                </div>
+                <div class="skill-progress-bg">
+                  <div class="skill-progress-fill" data-width="85%"></div>
+                </div>
+              </div>
+
+              <div class="glass-card skill-card reveal-fade-up">
+                <div class="skill-header">
+                  <div class="skill-icon">
+                    <i class="fa-brands fa-github"></i>
+                  </div>
+                  <div class="skill-name">GitHub</div>
+                </div>
+                <div class="skill-progress-bg">
+                  <div class="skill-progress-fill" data-width="90%"></div>
+                </div>
+              </div>
+
+              <div class="glass-card skill-card reveal-fade-up">
+                <div class="skill-header">
+                  <div class="skill-icon">
+                    <i
+                      class="fa-solid fa-laptop-code"
+                      style="color: #007acc"
+                    ></i>
+                  </div>
+                  <div class="skill-name">VS Code</div>
+                </div>
+                <div class="skill-progress-bg">
+                  <div class="skill-progress-fill" data-width="95%"></div>
+                </div>
+              </div>
+
+              <div class="glass-card skill-card reveal-fade-up">
+                <div class="skill-header">
+                  <div class="skill-icon">
+                    <i
+                      class="fa-solid fa-paper-plane"
+                      style="color: #ec4899"
+                    ></i>
+                  </div>
+                  <div class="skill-name">EmailJS Integration</div>
+                </div>
+                <div class="skill-progress-bg">
+                  <div class="skill-progress-fill" data-width="90%"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== SERVICES SECTION ==================== -->
+      <section class="section-padding" id="services">
+        <div class="container">
+          <div class="section-header reveal-fade-up">
+            <div class="section-badge">What I Offer</div>
+            <h2 class="section-title">Services Built for Impact</h2>
+            <p class="section-subtitle">
+              Tailored web design and development solutions for growing
+              businesses.
+            </p>
+          </div>
+
+          <div class="services-grid">
+            <div class="glass-card service-card reveal-fade-up">
+              <div class="service-icon">
+                <i class="fa-solid fa-building"></i>
+              </div>
+              <h3 class="service-title">Business Website Development</h3>
+              <p class="service-desc">
+                Custom multi-page websites tailored to showcase your business
+                services, impress clients, and drive organic leads.
+              </p>
+            </div>
+
+            <div class="glass-card service-card reveal-fade-up">
+              <div class="service-icon"><i class="fa-solid fa-rocket"></i></div>
+              <h3 class="service-title">Landing Page Design</h3>
+              <p class="service-desc">
+                High-converting, high-impact landing pages optimized for
+                marketing campaigns, product launches, and lead generation.
+              </p>
+            </div>
+
+            <div class="glass-card service-card reveal-fade-up">
+              <div class="service-icon">
+                <i class="fa-solid fa-user-tie"></i>
+              </div>
+              <h3 class="service-title">Portfolio Websites</h3>
+              <p class="service-desc">
+                Sleek, personalized portfolio sites for professionals,
+                freelancers, and creatives wanting to stand out from
+                competitors.
+              </p>
+            </div>
+
+            <div class="glass-card service-card reveal-fade-up">
+              <div class="service-icon">
+                <i class="fa-solid fa-wand-magic-sparkles"></i>
+              </div>
+              <h3 class="service-title">Website Redesign</h3>
+              <p class="service-desc">
+                Modernizing outdated websites into sleek, dark-themed or
+                minimalist visual masterworks with improved performance.
+              </p>
+            </div>
+
+            <div class="glass-card service-card reveal-fade-up">
+              <div class="service-icon">
+                <i class="fa-solid fa-mobile-screen"></i>
+              </div>
+              <h3 class="service-title">Responsive Website Development</h3>
+              <p class="service-desc">
+                Ensuring seamless layout behavior and touch ergonomics across
+                desktop monitors, laptops, tablets, and smartphones.
+              </p>
+            </div>
+
+            <div class="glass-card service-card reveal-fade-up">
+              <div class="service-icon">
+                <i class="fa-solid fa-cloud-arrow-up"></i>
+              </div>
+              <h3 class="service-title">Website Deployment</h3>
+              <p class="service-desc">
+                Hassle-free hosting setup, domain mapping, SSL certificate
+                configuration, and continuous deployment pipeline setup.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== FEATURED PROJECTS ==================== -->
+      <section class="section-padding" id="projects">
+        <div class="container">
+          <div class="section-header reveal-fade-up">
+            <div class="section-badge">My Work</div>
+            <h2 class="section-title">Featured Projects</h2>
+            <p class="section-subtitle">
+              Handcrafted web experiences designed for performance and aesthetic
+              perfection.
+            </p>
+          </div>
+
+          <div class="projects-grid">
+            <!-- Project 1 -->
+            <div class="glass-card project-card reveal-fade-up">
+              <div class="project-img-wrapper">
+                <img
+                  src="assets/images/dental_clinic.jpg"
+                  alt="Dental Clinic Website Mockup"
+                  class="project-img"
+                  loading="lazy"
+                />
+              </div>
+              <div class="project-content">
+                <h3 class="project-title">Dental Clinic Website</h3>
+                <p class="project-desc">
+                  A modern healthcare platform featuring online appointment
+                  scheduling, doctor profiles, and service pricing cards.
+                </p>
+                <div class="project-tags">
+                  <span class="tag">HTML5</span>
+                  <span class="tag">CSS3</span>
+                  <span class="tag">JavaScript</span>
+                  <span class="tag">Responsive</span>
+                </div>
+                <div class="project-actions">
+                  <a
+                    href="https://dental-clinic-pi-lake.vercel.app/"
+                    target="_blank"
+                    rel="noopener"
+                    class="btn btn-primary"
+                    ><i class="fa-solid fa-arrow-up-right-from-square"></i> Live
+                    Demo</a
+                  >
+                  <a
+                    href="https://github.com/ayushiii07/dental-clinic"
+                    target="_blank"
+                    rel="noopener"
+                    class="btn btn-outline"
+                    ><i class="fa-brands fa-github"></i> GitHub</a
+                  >
+                </div>
+              </div>
+            </div>
+
+            <!-- Project 2 -->
+            <div class="glass-card project-card reveal-fade-up">
+              <div class="project-img-wrapper">
+                <img
+                  src="assets/images/cafe_website.jpg"
+                  alt="Cafe Website Mockup"
+                  class="project-img"
+                  loading="lazy"
+                />
+              </div>
+              <div class="project-content">
+                <h3 class="project-title">Artisan Cafe & Bakery</h3>
+                <p class="project-desc">
+                  Warm, ambient digital presence for a specialty coffee shop
+                  with interactive food menu filters and reservation form.
+                </p>
+                <div class="project-tags">
+                  <span class="tag">HTML5</span>
+                  <span class="tag">Custom CSS</span>
+                  <span class="tag">Vanilla JS</span>
+                  <span class="tag">Glassmorphic UI</span>
+                </div>
+                <div class="project-actions">
+                  <a
+                    href="https://cafe-tan-nine.vercel.app/"
+                    target="_blank"
+                    rel="noopener"
+                    class="btn btn-primary"
+                    ><i class="fa-solid fa-arrow-up-right-from-square"></i> Live
+                    Demo</a
+                  >
+                  <a
+                    href="https://github.com/ayushiii07/cafe"
+                    target="_blank"
+                    rel="noopener"
+                    class="btn btn-outline"
+                    ><i class="fa-brands fa-github"></i> GitHub</a
+                  >
+                </div>
+              </div>
+            </div>
+
+            <!-- Project 3 -->
+            <div class="glass-card project-card reveal-fade-up">
+              <div class="project-img-wrapper">
+                <img
+                  src="assets/images/gym_website.jpg"
+                  alt="Gym Website Mockup"
+                  class="project-img"
+                  loading="lazy"
+                />
+              </div>
+              <div class="project-content">
+                <h3 class="project-title">Pulse Fitness Gym</h3>
+                <p class="project-desc">
+                  High-energy dark mode fitness landing page showcasing workout
+                  plans, trainer rosters, and membership tier cards.
+                </p>
+                <div class="project-tags">
+                  <span class="tag">HTML5</span>
+                  <span class="tag">CSS Grid</span>
+                  <span class="tag">JavaScript</span>
+                  <span class="tag">Animations</span>
+                </div>
+                <div class="project-actions">
+                  <a
+                    href="https://gym-tau-sable.vercel.app/"
+                    target="_blank"
+                    rel="noopener"
+                    class="btn btn-primary"
+                    ><i class="fa-solid fa-arrow-up-right-from-square"></i> Live
+                    Demo</a
+                  >
+                  <a
+                    href="https://github.com/ayushiii07/gym"
+                    target="_blank"
+                    rel="noopener"
+                    class="btn btn-outline"
+                    ><i class="fa-brands fa-github"></i> GitHub</a
+                  >
+                </div>
+              </div>
+            </div>
+
+            <!-- Project 4 -->
+            <div class="glass-card project-card reveal-fade-up">
+              <div class="project-img-wrapper">
+                <img
+                  src="assets/images/interior_designer.jpg"
+                  alt="Interior Designer Portfolio Mockup"
+                  class="project-img"
+                  loading="lazy"
+                />
+              </div>
+              <div class="project-content">
+                <h3 class="project-title">Luxe Interior Design Studio</h3>
+                <p class="project-desc">
+                  Minimalist luxury architectural portfolio emphasizing
+                  high-resolution visual storytelling and smooth scroll.
+                </p>
+                <div class="project-tags">
+                  <span class="tag">HTML5</span>
+                  <span class="tag">CSS Variables</span>
+                  <span class="tag">JS Parallax</span>
+                  <span class="tag">SEO Optimized</span>
+                </div>
+                <div class="project-actions">
+                  <a
+                    href="https://interior-designs-olive.vercel.app/"
+                    target="_blank"
+                    rel="noopener"
+                    class="btn btn-primary"
+                    ><i class="fa-solid fa-arrow-up-right-from-square"></i> Live
+                    Demo</a
+                  >
+                  <a
+                    href="https://github.com/ayushiii07/interior-designs"
+                    target="_blank"
+                    rel="noopener"
+                    class="btn btn-outline"
+                    ><i class="fa-brands fa-github"></i> GitHub</a
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== WHY WORK WITH ME ==================== -->
+      <section class="section-padding">
+        <div class="container">
+          <div class="section-header reveal-fade-up">
+            <div class="section-badge">Value Guarantee</div>
+            <h2 class="section-title">Why Work With Me?</h2>
+            <p class="section-subtitle">
+              Dedicated to delivering excellence in every pixel and line of
+              code.
+            </p>
+          </div>
+
+          <div class="features-grid">
+            <div class="glass-card feature-card reveal-fade-up">
+              <div class="feature-icon">
+                <i class="fa-solid fa-mobile-button"></i>
+              </div>
+              <h3 class="feature-title">Mobile Responsive Design</h3>
+              <p class="feature-desc">
+                Flawless user experience on every viewport size from smartphones
+                to large desktop screens.
+              </p>
+            </div>
+
+            <div class="glass-card feature-card reveal-fade-up">
+              <div class="feature-icon">
+                <i class="fa-solid fa-bolt-lightning"></i>
+              </div>
+              <h3 class="feature-title">Fast Performance</h3>
+              <p class="feature-desc">
+                Optimized asset loads, lightweight CSS, and efficient JS
+                ensuring sub-second page loads.
+              </p>
+            </div>
+
+            <div class="glass-card feature-card reveal-fade-up">
+              <div class="feature-icon"><i class="fa-solid fa-code"></i></div>
+              <h3 class="feature-title">Clean Code Structure</h3>
+              <p class="feature-desc">
+                Modular, well-commented code following modern W3C HTML5 & CSS3
+                standard best practices.
+              </p>
+            </div>
+
+            <div class="glass-card feature-card reveal-fade-up">
+              <div class="feature-icon">
+                <i class="fa-solid fa-magnifying-glass-chart"></i>
+              </div>
+              <h3 class="feature-title">SEO Friendly Structure</h3>
+              <p class="feature-desc">
+                Semantic markup, heading hierarchy, and meta tags designed to
+                boost search engine visibility.
+              </p>
+            </div>
+
+            <div class="glass-card feature-card reveal-fade-up">
+              <div class="feature-icon">
+                <i class="fa-solid fa-palette"></i>
+              </div>
+              <h3 class="feature-title">Modern UI Aesthetics</h3>
+              <p class="feature-desc">
+                SaaS-inspired luxury visual styling with glassmorphism, subtle
+                gradients, and dark mode.
+              </p>
+            </div>
+
+            <div class="glass-card feature-card reveal-fade-up">
+              <div class="feature-icon">
+                <i class="fa-solid fa-comments"></i>
+              </div>
+              <h3 class="feature-title">Easy Communication</h3>
+              <p class="feature-desc">
+                Prompt responses, regular progress updates, and transparent
+                project milestones.
+              </p>
+            </div>
+
+            <div class="glass-card feature-card reveal-fade-up">
+              <div class="feature-icon">
+                <i class="fa-solid fa-headset"></i>
+              </div>
+              <h3 class="feature-title">Ongoing Support</h3>
+              <p class="feature-desc">
+                Post-launch assistance, minor updates, and technical guidance
+                whenever you need it.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== DEVELOPMENT PROCESS ==================== -->
+      <section class="section-padding" id="process">
+        <div class="container">
+          <div class="section-header reveal-fade-up">
+            <div class="section-badge">Workflow</div>
+            <h2 class="section-title">Development Process</h2>
+            <p class="section-subtitle">
+              A structured 6-step roadmap from initial concept to live launch.
+            </p>
+          </div>
+
+          <div class="timeline-process">
+            <!-- Step 1 -->
+            <div class="timeline-step reveal-fade-up">
+              <div class="timeline-number">1</div>
+              <div class="glass-card timeline-content">
+                <h3>Requirement Discussion</h3>
+                <p>
+                  We discuss your brand goals, target audience, preferred color
+                  scheme, and site features.
+                </p>
+              </div>
+            </div>
+
+            <!-- Step 2 -->
+            <div class="timeline-step reveal-fade-up">
+              <div class="timeline-number">2</div>
+              <div class="glass-card timeline-content">
+                <h3>UI Planning</h3>
+                <p>
+                  Wireframing the layout structure, selecting typography, and
+                  defining visual aesthetic guidelines.
+                </p>
+              </div>
+            </div>
+
+            <!-- Step 3 -->
+            <div class="timeline-step reveal-fade-up">
+              <div class="timeline-number">3</div>
+              <div class="glass-card timeline-content">
+                <h3>Development</h3>
+                <p>
+                  Writing clean, semantic HTML5, CSS3 styling, and JavaScript
+                  logic to bring the design to life.
+                </p>
+              </div>
+            </div>
+
+            <!-- Step 4 -->
+            <div class="timeline-step reveal-fade-up">
+              <div class="timeline-number">4</div>
+              <div class="glass-card timeline-content">
+                <h3>Testing</h3>
+                <p>
+                  Cross-browser testing, mobile responsiveness checks,
+                  performance audit, and link validation.
+                </p>
+              </div>
+            </div>
+
+            <!-- Step 5 -->
+            <div class="timeline-step reveal-fade-up">
+              <div class="timeline-number">5</div>
+              <div class="glass-card timeline-content">
+                <h3>Deployment</h3>
+                <p>
+                  Mapping custom domains, configuring hosting servers, SSL
+                  security, and publishing the live site.
+                </p>
+              </div>
+            </div>
+
+            <!-- Step 6 -->
+            <div class="timeline-step reveal-fade-up">
+              <div class="timeline-number">6</div>
+              <div class="glass-card timeline-content">
+                <h3>Ongoing Support</h3>
+                <p>
+                  Providing post-deployment checks, documentation, and
+                  continuous maintenance updates.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== TESTIMONIALS ====================
+    <section class="section-padding">
+      <div class="container">
+        <div class="section-header reveal-fade-up">
+          <div class="section-badge">Client Feedback</div>
+          <h2 class="section-title">What Clients Say</h2>
+          <p class="section-subtitle">Real experiences from business owners and collaborators.</p>
+        </div>
+
+        <div class="testimonials-grid">
+          <div class="glass-card testimonial-card reveal-fade-up">
+            <div class="stars">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+            </div>
+            <p class="testimonial-quote">
+              "Ayushi delivered our dental clinic website faster than expected! The dark aesthetic and clean booking layout have brought us a steady stream of new patient appointments."
+            </p>
+            <div class="client-info">
+              <div class="client-avatar">DR</div>
+              <div>
+                <div class="client-name">Dr. Rajesh Sharma</div>
+                <div class="client-role">Founder, Dental Care Clinic</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="glass-card testimonial-card reveal-fade-up">
+            <div class="stars">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+            </div>
+            <p class="testimonial-quote">
+              "Working with Ayushi was seamless. She turned our vague ideas into a luxury interior portfolio website that looks like it belongs on Apple's showcase!"
+            </p>
+            <div class="client-info">
+              <div class="client-avatar">PM</div>
+              <div>
+                <div class="client-name">Priya Mehta</div>
+                <div class="client-role">Lead Architect, Luxe Spaces</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="glass-card testimonial-card reveal-fade-up">
+            <div class="stars">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+            </div>
+            <p class="testimonial-quote">
+              "The website performance and mobile responsiveness are outstanding. Ayushi is extremely professional, communicative, and detail-oriented."
+            </p>
+            <div class="client-info">
+              <div class="client-avatar">AK</div>
+              <div>
+                <div class="client-name">Aman Kapoor</div>
+                <div class="client-role">Co-Founder, Pulse Gym</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section> -->
+
+      <!-- ==================== FAQ ACCORDION ==================== -->
+      <section class="section-padding">
+        <div class="container">
+          <div class="section-header reveal-fade-up">
+            <div class="section-badge">FAQ</div>
+            <h2 class="section-title">Frequently Asked Questions</h2>
+            <p class="section-subtitle">
+              Got questions? Find clear answers right here.
+            </p>
+          </div>
+
+          <div class="faq-container reveal-fade-up">
+            <div class="glass-card faq-item">
+              <button class="faq-question">
+                <span>How long does a website take to build?</span>
+                <i class="fa-solid fa-chevron-down faq-toggle-icon"></i>
+              </button>
+              <div class="faq-answer">
+                Typically, a custom business website or portfolio takes 1 to 2
+                weeks depending on the complexity of design, pages, and
+                interactive features required.
+              </div>
+            </div>
+
+            <div class="glass-card faq-item">
+              <button class="faq-question">
+                <span>Do you provide web hosting & domain setup?</span>
+                <i class="fa-solid fa-chevron-down faq-toggle-icon"></i>
+              </button>
+              <div class="faq-answer">
+                Yes! I assist with selecting the best hosting providers (such as
+                Vercel, Netlify, or Hostinger), connecting your domain, and
+                setting up free SSL encryption certificates.
+              </div>
+            </div>
+
+            <div class="glass-card faq-item">
+              <button class="faq-question">
+                <span>Is the website mobile responsive?</span>
+                <i class="fa-solid fa-chevron-down faq-toggle-icon"></i>
+              </button>
+              <div class="faq-answer">
+                100%! Every site I build is mobile-first, ensuring smooth layout
+                adaptation across mobile phones, tablets, laptops, and 4K
+                desktop screens.
+              </div>
+            </div>
+
+            <div class="glass-card faq-item">
+              <button class="faq-question">
+                <span>Can you redesign my existing website?</span>
+                <i class="fa-solid fa-chevron-down faq-toggle-icon"></i>
+              </button>
+              <div class="faq-answer">
+                Absolutely. I can revamp outdated websites into sleek, modern,
+                dark-themed SaaS-inspired designs with better load speeds and
+                higher lead conversion rates.
+              </div>
+            </div>
+
+            <div class="glass-card faq-item">
+              <button class="faq-question">
+                <span>Do you offer maintenance and ongoing support?</span>
+                <i class="fa-solid fa-chevron-down faq-toggle-icon"></i>
+              </button>
+              <div class="faq-answer">
+                Yes, I provide post-launch support, bug fixes, content updates,
+                and performance checks to keep your website running smoothly.
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== CONTACT SECTION ==================== -->
+      <section class="section-padding" id="contact">
+        <div class="container">
+          <div class="section-header reveal-fade-up">
+            <div class="section-badge">Get In Touch</div>
+            <h2 class="section-title">Let's Build Something Great</h2>
+            <p class="section-subtitle">
+              Have a project idea or want to discuss a website? Send me a
+              message!
+            </p>
+          </div>
+
+          <div class="contact-grid">
+            <div class="glass-card contact-info-card reveal-fade-up">
+              <h3>Contact Information</h3>
+              <p style="color: var(--text-muted)">
+                Feel free to reach out via email, phone, or direct WhatsApp
+                chat.
+              </p>
+
+              <div class="contact-item">
+                <div class="contact-icon">
+                  <i class="fa-solid fa-envelope"></i>
+                </div>
+                <div>
+                  <div class="contact-label">Email</div>
+                  <div class="contact-value">
+                    <a href="mailto:ayushiidesigns@gmail.com">
+                      ayushiidesigns@gmail.com
+                    </a>
+                  </div>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <div class="contact-icon">
+                  <i class="fa-solid fa-phone"></i>
+                </div>
+                <div>
+                  <div class="contact-label">Phone</div>
+                  <div class="contact-value">
+                    <a href="tel:+919876543210">+91 8292357199</a>
+                  </div>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <div class="contact-icon">
+                  <i class="fa-solid fa-location-dot"></i>
+                </div>
+                <div>
+                  <div class="contact-label">Location</div>
+                  <div class="contact-value">
+                    India (Available Worldwide Remote)
+                  </div>
+                </div>
+              </div>
+
+              <!-- WhatsApp CTA Button -->
+              <a
+                href="https://wa.me/918292357199?text=Hi%20Ayushi,%20I%20visited%20your%20portfolio%20and%20would%20like%20to%20discuss%20a%20website%20project."
+                target="_blank"
+                rel="noopener"
+                class="btn"
+                style="
+                  background: #25d366;
+                  color: #fff;
+                  border-radius: var(--radius-sm);
+                  margin-top: 10px;
+                "
+              >
+                <i class="fa-brands fa-whatsapp" style="font-size: 1.2rem"></i>
+                Chat on WhatsApp
+              </a>
+
+              <!-- Styled Map Frame Placeholder -->
+              <div
+                style="
+                  margin-top: 20px;
+                  border-radius: var(--radius-sm);
+                  overflow: hidden;
+                  border: 1px solid var(--bg-glass-border);
+                  height: 140px;
+                  background: #0c101a;
+                  display: flex;
+                  align-items: center;
+                  justify-content: center;
+                  color: var(--text-muted);
+                  font-size: 0.9rem;
+                "
+              >
+                <i style="margin-right: 8px; color: var(--accent-primary)"></i>
+                Let's work together to make your business grow
+              </div>
+            </div>
+
+            <!-- Contact Form -->
+            <form
+              class="glass-card contact-form reveal-fade-up"
+              id="contactForm"
+            >
+              <div class="form-group">
+                <label for="user_name" class="form-label">Your Name</label>
+                <input
+                  type="text"
+                  id="user_name"
+                  name="user_name"
+                  class="form-input"
+                  placeholder="e.g. John Doe"
+                  required
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="user_email" class="form-label">Your Email</label>
+                <input
+                  type="email"
+                  id="user_email"
+                  name="user_email"
+                  class="form-input"
+                  placeholder="e.g. john@example.com"
+                  required
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="user_phone" class="form-label"
+                  >Phone Number (Optional)</label
+                >
+                <input
+                  type="tel"
+                  id="user_phone"
+                  name="user_phone"
+                  class="form-input"
+                  placeholder="e.g. +1 234 567 890"
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="user_message" class="form-label"
+                  >Project Details / Message</label
+                >
+                <textarea
+                  id="user_message"
+                  name="user_message"
+                  class="form-textarea"
+                  placeholder="Tell me about your project, timeline, and goals..."
+                  required
+                ></textarea>
+              </div>
+
+              <button
+                type="submit"
+                class="btn btn-primary"
+                style="width: 100%; border-radius: var(--radius-sm)"
+              >
+                <i class="fa-solid fa-paper-plane"></i> Send Message
+              </button>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <a href="#home" class="nav-logo">
+              <span class="logo-badge"></span>
+              <span>Ayushi<span class="text-gradient">.dev</span></span>
+            </a>
+            <p>
+              Frontend Web Developer dedicated to building high-quality, modern,
+              and high-converting websites for clients globally.
+            </p>
+          </div>
+
+          <div>
+            <h4 class="footer-title">Quick Links</h4>
+            <div class="footer-links">
+              <a href="#home">Home</a>
+              <a href="#about">About</a>
+              <a href="#skills">Skills</a>
+              <a href="#services">Services</a>
+              <a href="#projects">Projects</a>
+              <a href="#contact">Contact</a>
+            </div>
+          </div>
+
+          <div>
+            <h4 class="footer-title">Connect</h4>
+            <div class="footer-links">
+              <a href="https://github.com/" target="_blank" rel="noopener"
+                ><i class="fa-brands fa-github"></i> GitHub</a
+              >
+              <a href="https://linkedin.com" target="_blank" rel="noopener"
+                ><i class="fa-brands fa-linkedin"></i> LinkedIn</a
+              >
+              <a href="mailto:ayushi.dev@example.com"
+                ><i class="fa-solid fa-envelope"></i> Email</a
+              >
+              <a
+                href="https://wa.me/919876543210"
+                target="_blank"
+                rel="noopener"
+                ><i class="fa-brands fa-whatsapp"></i> WhatsApp</a
+              >
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <div>&copy; 2026 Ayushi. All rights reserved.</div>
+          <div>
+            Designed & Developed by
+            <span class="text-gradient" style="font-weight: 700">Ayushi</span>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Scroll To Top Button -->
+    <button class="scroll-top-btn" id="scrollTopBtn" aria-label="Scroll to top">
+      <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <!-- JavaScript Modules -->
+    <script src="js/particle-bg.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>
